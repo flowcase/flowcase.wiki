@@ -1,7 +1,7 @@
 Flowcase can run on Windows and Linux with Docker.
 
 > [!WARNING]
-Flowcase is still in beta and updating may break the database. You may want to specify the version.
+Flowcase is still in beta and updating may break the database. You may want to specify the version, e.g. ```flowcaseweb/flowcase:0.2.0```.
 
 1. Pull the Docker image:
 
