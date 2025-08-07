@@ -10,12 +10,11 @@ Before you begin developing with Flowcase, ensure you have:
 
 - **Git**: Version control system
 - **Docker**: 20.0+ with Docker Compose
-- **Python**: 3.8+ for local development (optional)
 - **Code Editor**: VS Code, PyCharm, or your preferred editor
 - **Basic Knowledge**: Flask, Docker, SQLAlchemy, JavaScript/HTML/CSS
 
 > [!INFO]
-> **Development Approach:** Flowcase development primarily uses Docker containers. Local Python development is optional but can be helpful for IDE support and debugging.
+> **Development Approach:** Flowcase development primarily uses Docker containers.
 
 ### Development Environment Setup
 
@@ -38,25 +37,6 @@ docker compose -f docker-compose.dev.yml up -d
 
 # View logs
 docker compose -f docker-compose.dev.yml logs -f
-```
-
-#### 3. Local Python Development (Optional)
-
-For IDE support and debugging:
-
-```bash
-# Create virtual environment
-python3 -m venv venv
-source venv/bin/activate  # Linux/Mac
-# or
-venv\Scripts\activate     # Windows
-
-# Install dependencies
-pip install -r requirements.txt
-
-# Set environment variables
-export FLASK_APP=run.py
-export FLASK_DEBUG=1
 ```
 
 ## 🏗️ Project Structure
@@ -126,42 +106,6 @@ flowcase/
 - System utilities
 
 ## 🔧 Development Workflow
-
-### Setting Up for Development
-
-#### 1. Environment Configuration
-
-Create a development configuration:
-
-```python
-# config/dev_config.py
-DEBUG = True
-SQLALCHEMY_ECHO = True  # Show SQL queries
-LOG_LEVEL = 'DEBUG'
-```
-
-#### 2. Database Development
-
-```bash
-# Access development database
-docker compose -f docker-compose.dev.yml exec web bash
-sqlite3 data/flowcase.db
-
-# Reset database during development
-docker compose -f docker-compose.dev.yml down
-rm data/flowcase.db data/.firstrun
-docker compose -f docker-compose.dev.yml up -d
-```
-
-#### 3. Live Reloading
-
-The development compose file mounts the source code, enabling live reloading:
-
-```yaml
-# docker-compose.dev.yml
-volumes:
-  - .:/flowcase  # Source code mounted for live updates
-```
 
 ### Making Changes
 
