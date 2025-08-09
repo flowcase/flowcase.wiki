@@ -5,7 +5,7 @@ This guide will walk you through installing Flowcase on your system. Flowcase ru
 > [!IMPORTANT]
 > **Data Persistence Requirements:** Flowcase requires persistent storage for the `data/` directory to maintain user accounts, configurations, and session keys across restarts. Plan your volume mounting strategy carefully before installation.
 
-## 📋 Prerequisites
+## Prerequisites
 
 Before installing Flowcase, ensure you have the following:
 
@@ -61,7 +61,7 @@ sudo usermod -aG docker $USER
 2. Install the application
 3. Start Docker Desktop
 
-## 🚀 Quick Installation
+## Quick Installation
 
 ### Method 1: Docker Compose (Recommended)
 
@@ -102,7 +102,7 @@ For development or testing with live code changes:
    docker compose -f docker-compose.dev.yml up -d
    ```
 
-## 🔧 Installation Options
+## Installation Options
 
 ### Production Deployment
 
@@ -191,7 +191,7 @@ If using a reverse proxy (recommended for production):
    </VirtualHost>
    ```
 
-## 🔐 SSL/TLS Configuration
+## SSL/TLS Configuration
 
 For secure access in production:
 
@@ -223,7 +223,7 @@ For secure access in production:
    }
    ```
 
-## 📊 Post-Installation
+## Post-Installation
 
 ### First Run Setup
 
@@ -268,7 +268,7 @@ For secure access in production:
    - Add a test droplet from the registry
    - Attempt to launch an instance
 
-## 🔧 Troubleshooting Installation
+## Troubleshooting Installation
 
 ### Common Issues
 
@@ -299,7 +299,7 @@ ls -la /var/run/docker.sock
 - Verify Docker containers are running
 - Check port binding configuration
 
-## 📁 Directory Structure
+## Directory Structure
 
 After installation, your directory structure should look like:
 

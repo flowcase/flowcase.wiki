@@ -6,7 +6,7 @@
 
 **Flowcase** is a cutting-edge open-source container streaming platform that serves as a free and completely open-source alternative to Kasm Workspaces, enabling secure container streaming for your applications.
 
-## 🌊 What is Flowcase?
+## What is Flowcase?
 
 Flowcase allows you to run applications inside Docker containers and stream them directly to users' web browsers. This enables:
 
@@ -15,39 +15,39 @@ Flowcase allows you to run applications inside Docker containers and stream them
 - **Centralized Management**: Administrators control application deployment and user access
 - **Resource Efficiency**: Dynamic container allocation based on demand
 
-## ✨ Key Features
+## Key Features
 
-### 🔓 **Open Source & Free**
+### **Open Source & Free**
 - MIT licensed and completely free
 - Community-driven development
 - No vendor lock-in
 
-### 🔒 **Secure Streaming**
+### **Secure Streaming**
 - Container isolation for security
 - Web-based access without client software
 - Encrypted communication
 
-### 👥 **User Management**
+### **User Management**
 - Role-based access control
 - Group-based permissions
 - Authentication system
 
-### 🎛️ **Admin Dashboard**
+### **Admin Dashboard**
 - Comprehensive administration panel
 - User and droplet management
 - System monitoring and logs
 
-### 🐳 **Docker Integration**
+### **Docker Integration**
 - Native Docker container support
 - Registry integration
 - Dynamic resource allocation
 
-### 🌐 **Cross-Platform**
+### **Cross-Platform**
 - Supports Windows, Linux, and macOS
 - Browser-based client interface
 - Mobile device compatibility
 
-## 📚 Documentation Structure
+## Documentation Structure
 
 ### Getting Started
 - **[Installation](Installation)** - Step-by-step setup guide
@@ -75,7 +75,7 @@ Flowcase allows you to run applications inside Docker containers and stream them
 - **[FAQ](FAQ)** - Frequently asked questions
 - **[Contributing](Contributing)** - How to contribute to the project
 
-## 🚀 Quick Navigation
+## Quick Navigation
 
 | I want to... | Go to |
 |--------------|-------|
@@ -86,7 +86,7 @@ Flowcase allows you to run applications inside Docker containers and stream them
 | Develop or contribute | [Development Guide](Development-Guide) |
 | Troubleshoot issues | [Troubleshooting](Troubleshooting) |
 
-## ⚠️ Development Status
+## Development Status
 
 > [!CAUTION]
 > This project is still in development and is not yet ready for production use. We do not currently support upgrading from older versions. Please use with caution.
@@ -97,14 +97,14 @@ Flowcase allows you to run applications inside Docker containers and stream them
 > [!WARNING]
 > **Data Persistence:** Ensure the `data/` directory is properly mounted as a persistent volume in your Docker setup. Loss of this directory results in complete data reset, including all users, droplets, and system configuration.
 
-## 🆘 Need Help?
+## Need Help?
 
 - 📖 Check the [FAQ](FAQ) for common questions
 - 🐛 Report issues on [GitHub Issues](https://github.com/flowcase/flowcase/issues)
 - 💬 Join our community discussions
 - 📧 Security issues: security@flowcase.org
 
-## 📄 License
+## License
 
 Flowcase is released under the [MIT License](https://github.com/flowcase/flowcase/blob/main/LICENSE).
 
